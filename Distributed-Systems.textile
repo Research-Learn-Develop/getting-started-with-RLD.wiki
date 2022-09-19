@@ -1,0 +1,1 @@
+To get started with RLD, you need to understand what are actually Distributed Systems:-
